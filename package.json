@@ -1,0 +1,30 @@
+{
+  "name": "nosso-turno",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jogo cooperativo em pixel art para duas pessoas e um celular.",
+  "author": "Gessiel",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "node tools/servidor.mjs",
+    "formatar": "prettier --write .",
+    "lint": "eslint .",
+    "verificar": "prettier --check . && eslint . && node tools/gerar-sw.mjs --conferir",
+    "sw": "node tools/gerar-sw.mjs",
+    "artes": "node tools/exportar-artes.mjs && node tools/gerar-sw.mjs",
+    "build": "node tools/empacotar.mjs",
+    "teste": "node tools/testes/historia.mjs && node tools/testes/posjogo.mjs",
+    "teste:telas": "node tools/testes/telas.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}

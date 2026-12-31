@@ -1,0 +1,3115 @@
+[
+ {
+  "arquivo": "personagens/lucas/spr_lucas_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_pijama_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_pijama_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_pijama_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_trabalho_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_trabalho_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_trabalho_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_festa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_festa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_festa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_passeio_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_passeio_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_passeio_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_time_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_time_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_time_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_florida_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_florida_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_florida_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_chef_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_chef_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_chef_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_moletom_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_moletom_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_moletom_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_dourado_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_dourado_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/lucas/spr_lucas_dourado_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_pijama_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_pijama_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_pijama_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_trabalho_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_trabalho_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_trabalho_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_festa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_festa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_festa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_passeio_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_passeio_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_passeio_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_gestante_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_gestante_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_gestante_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_gestante_barriga_strip2.png",
+  "quadros": 2,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "barriga1",
+   "barriga2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_hospital_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_hospital_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_hospital_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_florido_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_florido_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_florido_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_jeans_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_jeans_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_jeans_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_listrada_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_listrada_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_listrada_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_moletom_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_moletom_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_moletom_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_dourado_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_dourado_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/larissa/spr_larissa_dourado_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/flavia/spr_flavia_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/flavia/spr_flavia_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/flavia/spr_flavia_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/flavia/spr_flavia_festa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/flavia/spr_flavia_festa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/flavia/spr_flavia_festa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/neneco/spr_neneco_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/neneco/spr_neneco_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/neneco/spr_neneco_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/neneco/spr_neneco_festa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/neneco/spr_neneco_festa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/neneco/spr_neneco_festa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/alessandra/spr_alessandra_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/alessandra/spr_alessandra_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/alessandra/spr_alessandra_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/alessandra/spr_alessandra_festa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/alessandra/spr_alessandra_festa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/alessandra/spr_alessandra_festa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/assis/spr_assis_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/assis/spr_assis_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/assis/spr_assis_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/assis/spr_assis_festa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/assis/spr_assis_festa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/assis/spr_assis_festa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/marina/spr_marina_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/marina/spr_marina_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/marina/spr_marina_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "personagens/cliente/spr_cliente_casa_movimento_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "parado",
+   "respirando",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "personagens/cliente/spr_cliente_casa_expressoes_strip10.png",
+  "quadros": 10,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "sorri",
+   "feliz",
+   "riso",
+   "triste",
+   "bravo",
+   "susto",
+   "chora",
+   "cansado",
+   "pisca",
+   "fala"
+  ]
+ },
+ {
+  "arquivo": "personagens/cliente/spr_cliente_casa_poses_strip4.png",
+  "quadros": 4,
+  "largura": 38,
+  "altura": 59,
+  "origem": {
+   "x": 19,
+   "y": 58
+  },
+  "nomes": [
+   "acena",
+   "acima",
+   "colo",
+   "frente"
+  ]
+ },
+ {
+  "arquivo": "bebes/joel/spr_joel_manta_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/joel/spr_joel_deitado_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/joel/spr_joel_sentado_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/joel/spr_joel_engatinha_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/joel/spr_joel_andando_strip3.png",
+  "quadros": 3,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "de_pe",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "bebes/joel/spr_joel_fantasias_strip4.png",
+  "quadros": 4,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "abelha",
+   "dino",
+   "marinheiro",
+   "dourado"
+  ]
+ },
+ {
+  "arquivo": "bebes/ellie/spr_ellie_manta_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/ellie/spr_ellie_deitado_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/ellie/spr_ellie_sentado_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/ellie/spr_ellie_engatinha_strip5.png",
+  "quadros": 5,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "calmo",
+   "riso",
+   "chora",
+   "dorme",
+   "o"
+  ]
+ },
+ {
+  "arquivo": "bebes/ellie/spr_ellie_andando_strip3.png",
+  "quadros": 3,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "de_pe",
+   "passo1",
+   "passo2"
+  ]
+ },
+ {
+  "arquivo": "bebes/ellie/spr_ellie_fantasias_strip4.png",
+  "quadros": 4,
+  "largura": 24,
+  "altura": 30,
+  "origem": {
+   "x": 12,
+   "y": 29
+  },
+  "nomes": [
+   "abelha",
+   "dino",
+   "marinheiro",
+   "dourado"
+  ]
+ },
+ {
+  "arquivo": "objetos/spr_movel.png",
+  "quadros": 1,
+  "largura": 9,
+  "altura": 41,
+  "origem": {
+   "x": -8,
+   "y": 20
+  }
+ },
+ {
+  "arquivo": "objetos/spr_aquario.png",
+  "quadros": 1,
+  "largura": 28,
+  "altura": 16,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_estante.png",
+  "quadros": 1,
+  "largura": 36,
+  "altura": 46,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_cachorro.png",
+  "quadros": 1,
+  "largura": 28,
+  "altura": 25,
+  "origem": {
+   "x": 13,
+   "y": 22
+  }
+ },
+ {
+  "arquivo": "objetos/spr_luzinhas.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 11,
+  "origem": {
+   "x": 90,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_fogao.png",
+  "quadros": 1,
+  "largura": 42,
+  "altura": 31,
+  "origem": {
+   "x": 0,
+   "y": -161
+  }
+ },
+ {
+  "arquivo": "objetos/spr_banheira.png",
+  "quadros": 1,
+  "largura": 117,
+  "altura": 45,
+  "origem": {
+   "x": 58,
+   "y": 14
+  }
+ },
+ {
+  "arquivo": "objetos/spr_planta.png",
+  "quadros": 1,
+  "largura": 23,
+  "altura": 31,
+  "origem": {
+   "x": 11,
+   "y": 31
+  }
+ },
+ {
+  "arquivo": "objetos/spr_quadro_coracao.png",
+  "quadros": 1,
+  "largura": 26,
+  "altura": 22,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_quadro_bebes.png",
+  "quadros": 1,
+  "largura": 22,
+  "altura": 18,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_quadro_familia.png",
+  "quadros": 1,
+  "largura": 32,
+  "altura": 28,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_coracao.png",
+  "quadros": 1,
+  "largura": 7,
+  "altura": 7,
+  "origem": {
+   "x": 3,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_lampada.png",
+  "quadros": 1,
+  "largura": 18,
+  "altura": 212,
+  "origem": {
+   "x": 9,
+   "y": 10
+  }
+ },
+ {
+  "arquivo": "objetos/spr_sofa_strip3.png",
+  "quadros": 3,
+  "largura": 145,
+  "altura": 56,
+  "origem": {
+   "x": 72,
+   "y": 30
+  }
+ },
+ {
+  "arquivo": "objetos/spr_sofa_frente_strip3.png",
+  "quadros": 3,
+  "largura": 145,
+  "altura": 38,
+  "origem": {
+   "x": 72,
+   "y": 6
+  }
+ },
+ {
+  "arquivo": "objetos/spr_cercado.png",
+  "quadros": 1,
+  "largura": 42,
+  "altura": 21,
+  "origem": {
+   "x": 0,
+   "y": 20
+  }
+ },
+ {
+  "arquivo": "objetos/spr_estrela.png",
+  "quadros": 1,
+  "largura": 9,
+  "altura": 9,
+  "origem": {
+   "x": 4,
+   "y": 4
+  }
+ },
+ {
+  "arquivo": "objetos/spr_berco_fundo.png",
+  "quadros": 1,
+  "largura": 44,
+  "altura": 34,
+  "origem": {
+   "x": 22,
+   "y": 34
+  }
+ },
+ {
+  "arquivo": "objetos/spr_berco_frente.png",
+  "quadros": 1,
+  "largura": 52,
+  "altura": 62,
+  "origem": {
+   "x": 25,
+   "y": 42
+  }
+ },
+ {
+  "arquivo": "objetos/spr_mesa_bolo_strip2.png",
+  "quadros": 2,
+  "largura": 64,
+  "altura": 74,
+  "origem": {
+   "x": 32,
+   "y": 24
+  }
+ },
+ {
+  "arquivo": "objetos/spr_carro.png",
+  "quadros": 1,
+  "largura": 93,
+  "altura": 54,
+  "origem": {
+   "x": 4,
+   "y": 22
+  }
+ },
+ {
+  "arquivo": "objetos/spr_carro_com_familia.png",
+  "quadros": 1,
+  "largura": 125,
+  "altura": 54,
+  "origem": {
+   "x": 4,
+   "y": 22
+  }
+ },
+ {
+  "arquivo": "objetos/spr_varal.png",
+  "quadros": 1,
+  "largura": 127,
+  "altura": 216,
+  "origem": {
+   "x": 79,
+   "y": 8
+  }
+ },
+ {
+  "arquivo": "objetos/spr_roupinhas_strip4.png",
+  "quadros": 4,
+  "largura": 22,
+  "altura": 23,
+  "origem": {
+   "x": 11,
+   "y": 12
+  }
+ },
+ {
+  "arquivo": "objetos/spr_cama_hospital.png",
+  "quadros": 1,
+  "largura": 98,
+  "altura": 50,
+  "origem": {
+   "x": 4,
+   "y": 24
+  }
+ },
+ {
+  "arquivo": "objetos/spr_balcao_farmacia.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 210,
+  "origem": {
+   "x": 90,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "objetos/spr_banca_feira.png",
+  "quadros": 1,
+  "largura": 29,
+  "altura": 17,
+  "origem": {
+   "x": 14,
+   "y": 10
+  }
+ },
+ {
+  "arquivo": "objetos/spr_galinha_strip2.png",
+  "quadros": 2,
+  "largura": 23,
+  "altura": 28,
+  "origem": {
+   "x": 10,
+   "y": 22
+  }
+ },
+ {
+  "arquivo": "objetos/spr_castelo_areia_strip3.png",
+  "quadros": 3,
+  "largura": 36,
+  "altura": 24,
+  "origem": {
+   "x": 18,
+   "y": 9
+  }
+ },
+ {
+  "arquivo": "objetos/spr_mesa_jantar.png",
+  "quadros": 1,
+  "largura": 56,
+  "altura": 41,
+  "origem": {
+   "x": 28,
+   "y": 18
+  }
+ },
+ {
+  "arquivo": "objetos/spr_mao.png",
+  "quadros": 1,
+  "largura": 17,
+  "altura": 22,
+  "origem": {
+   "x": 8,
+   "y": 1
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_sala_manha.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_sala_dia.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_sala_tarde.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_sala_noite.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_cozinha_manha.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_cozinha_noite.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_banheiro.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_quarto_bebe_vazio.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_quarto_casal_noite.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_hospital.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_hospital_espera.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_hospital_parto.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_farmacia.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_quintal_dia.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_quintal_tarde.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_obra.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_rua.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_festa.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_fachada.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_praca.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_feira.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_sitio.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_praia.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_restaurante.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "cenarios/bg_titulo.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 240,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_roupa.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 10,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_livro.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 11,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_trofeu.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 11,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_voltar.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 11,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_engrenagem.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 11,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_casa.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 10,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_loja.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 10,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_mapa.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 10,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_estrela.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 10,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_sol.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 11,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_musica.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 9,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_som.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 9,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_texto.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 9,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_vibra.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 9,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/icones/ico_cadeado.png",
+  "quadros": 1,
+  "largura": 13,
+  "altura": 9,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/logo_nosso_turno.png",
+  "quadros": 1,
+  "largura": 141,
+  "altura": 64,
+  "origem": {
+   "x": 69,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/logo_turno_em_dobro.png",
+  "quadros": 1,
+  "largura": 141,
+  "altura": 64,
+  "origem": {
+   "x": 69,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "interface/spr_fonte_strip111.png",
+  "quadros": 111,
+  "largura": 5,
+  "altura": 12,
+  "origem": {
+   "x": 0,
+   "y": 0
+  },
+  "nomes": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "h",
+   "i",
+   "j",
+   "k",
+   "l",
+   "m",
+   "n",
+   "o",
+   "p",
+   "q",
+   "r",
+   "s",
+   "t",
+   "u",
+   "v",
+   "w",
+   "x",
+   "y",
+   "z",
+   ".",
+   ",",
+   "!",
+   "?",
+   ":",
+   ";",
+   "-",
+   "+",
+   "=",
+   "'",
+   "\"",
+   "(",
+   ")",
+   "/",
+   "$",
+   "%",
+   "·",
+   "♥",
+   "▼",
+   "▶",
+   "◀",
+   "✓",
+   "º",
+   "ª",
+   "●",
+   "á",
+   "à",
+   "â",
+   "ã",
+   "é",
+   "ê",
+   "í",
+   "ó",
+   "ô",
+   "õ",
+   "ú",
+   "ç",
+   "Á",
+   "À",
+   "Â",
+   "Ã",
+   "É",
+   "Ê",
+   "Í",
+   "Ó",
+   "Ô",
+   "Õ",
+   "Ú",
+   "Ç"
+  ]
+ },
+ {
+  "arquivo": "fotos/foto_teste.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_gemeos.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_nomes.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_quarto.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_nascimento.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_colo.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_avos.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_madrugada.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_palpites.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_colica.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_sorriso.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_ano.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_dente.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_palavra.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_mangueira.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_domingo.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_apagao.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_danca.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_desenho.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_praca.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_feira.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_praia.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_encontro.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_sitio.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_varanda.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_viagem.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "fotos/foto_chave.png",
+  "quadros": 1,
+  "largura": 80,
+  "altura": 66,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "icones/icone-192.png",
+  "quadros": 1,
+  "largura": 192,
+  "altura": 192,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "icones/icone-512.png",
+  "quadros": 1,
+  "largura": 512,
+  "altura": 512,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "icones/icone-maskable-512.png",
+  "quadros": 1,
+  "largura": 512,
+  "altura": 512,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "icones/apple-touch-icon.png",
+  "quadros": 1,
+  "largura": 180,
+  "altura": 180,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "arquivo": "icones/favicon-32.png",
+  "quadros": 1,
+  "largura": 32,
+  "altura": 32,
+  "origem": {
+   "x": 0,
+   "y": 0
+  }
+ }
+]
